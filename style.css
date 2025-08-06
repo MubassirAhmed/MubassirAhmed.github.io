@@ -5,12 +5,20 @@ body {
     align-items: center;       /* center vertically */
     height: 100vh;             /* full viewport height */
     margin: 0;
-    font-family: 'Inter', sans-serif;
-}
+    /* font-family: 'Courier New', Courier, monospace; */
+    /* font-family: 'Overpass Mono', monospace; */
+    /* font-family: 'Space Mono', monospace; */
+    /* font-family: 'Roboto Mono', monospace; */
+    font-family: 'IBM Plex Mono', monospace;
+    
+
+
+
+
 
 /* Content container */
 .container {
-    width: 90%;         
+    width: 80%;         
     max-width: 600px;   
     text-align: left;   
 }
