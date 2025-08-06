@@ -1,0 +1,46 @@
+/* Global styling */
+body {
+    display: flex;
+    justify-content: center;   /* center horizontally */
+    align-items: center;       /* center vertically */
+    height: 100vh;             /* full viewport height */
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Content container */
+.container {
+    width: 90%;         
+    max-width: 600px;   
+    text-align: left;   
+}
+
+/* Typography */
+h1 {
+    margin-top: 0;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    margin: 0.5rem 0;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: #0073e6;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Special links */
+.older-posts, .back-link {
+    margin-top: 2rem;
+    font-weight: 600;
+}
